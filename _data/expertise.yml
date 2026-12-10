@@ -23,10 +23,11 @@
   title: Board bring-up
   description: First power-on of a new board, through rails, clocks, debug access and drivers, until the firmware runs. Schematics and layout too, when a project needs them.
 
-- name: MC
-  type: hardware
-  title: Motor controllers
-  description: Control electronics and the firmware that drives them.
+- name: SEC
+  type: security
+  title: Firmware security research
+  description: >-
+    Mostly exploitability: whether a bug in firmware can really be used, and how far it gets.
 
 - name: LNX
   type: software
